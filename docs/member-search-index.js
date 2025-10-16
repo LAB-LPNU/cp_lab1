@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"main.java.com.lab1","c":"Lab1BatiukovKI305","l":"Lab1BatiukovKI305()","u":"%3Cinit%3E()"},{"p":"main.java.com.lab1","c":"Lab1BatiukovKI305","l":"main(String[])","u":"main(java.lang.String[])"}];updateSearchResults();

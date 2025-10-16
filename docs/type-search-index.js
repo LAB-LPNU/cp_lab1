@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"main.java.com.lab1","l":"Lab1BatiukovKI305"}];updateSearchResults();
