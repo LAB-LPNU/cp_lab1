@@ -1,5 +1,8 @@
 package main.java.com.lab1;
 import java.util.Scanner;
+import java.io.BufferedWriter;
+import java.io.FileWriter;
+import java.io.IOException;
 /**
  *  Об'єкт класу <code>Lab1BatiukovKI305</code> друкує в консоль матрицю згідно варіанту
  * 
@@ -14,6 +17,7 @@ public class Lab1BatiukovKI305 {
 
         // 1. Введення розміру матриці
         System.out.print("Введіть розмір квадратної матриці (n): ");
+
         int n;
         if (scanner.hasNextInt()) {
             n = scanner.nextInt();
@@ -56,11 +60,17 @@ public class Lab1BatiukovKI305 {
             }
         }
 
-        for (char[] row : jaggedArray) {
-            for (char c : row) {
-                System.out.print(c + " ");
+        try (BufferedWriter writer = new BufferedWriter(new FileWriter("output.txt"))) {
+            for (char[] row : jaggedArray) {
+                for (char c : row) {
+                    System.out.print(c + " ");
+                    writer.write(c + " ");
+                }
+                writer.write('\n');
+                System.out.println();
             }
-            System.out.println();
+        } catch (IOException e) {
+            e.printStackTrace();
         }
         scanner.close();
     }
